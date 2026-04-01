@@ -1,0 +1,33 @@
+{
+  "name": "@brunolune/0g-conciliator",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "SDK to integrate the 0G Conciliator Agent into any project",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@0glabs/0g-ts-sdk": "^0.5.0",
+    "viem": "^2.45.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brunolune/0g-conciliator-agent"
+  },
+  "keywords": ["0g", "blockchain", "ai-agent", "conciliation", "dao", "governance"]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "0g-conciliator-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Decentralized AI agent that conciliates team proposals and generates compromise solutions using 0G blockchain",
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm --filter agent dev",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "packageManager": "pnpm@9.15.0"
+}
